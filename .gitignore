@@ -28,3 +28,6 @@ htmlcov/
 
 # OS
 .DS_Store
+
+# Security keys : JWT RS256 Keys
+services/auth-service/keys/

@@ -1,0 +1,21 @@
+
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Database
+pymongo
+
+# Configuration
+pydantic-settings
+python-dotenv
+
+# Authentication & Security
+pwdlib[argon2]
+PyJWT[crypto]
+
+# HTTP Client
+httpx
+
+# Email Validation
+email-validator
